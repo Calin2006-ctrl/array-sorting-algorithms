@@ -1,1 +1,1 @@
-#Sorting Algotiyhms for Beginners
+#Sorting Algorithm for Integer Arrays
